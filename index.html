@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protocolo Vida Próspera 7D | Transformação Feminina</title>
+    
+    <!-- Scripts de Rastreamento (UTMify) -->
+    <script src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+            data-utmify-prevent-xcod-sck
+            data-utmify-prevent-subids
+            async
+            defer></script>
+       
+    <script>
+        window.pixelId = "69656cfcf7d615a43ae5161c";
+        var a = document.createElement("script");
+        a.setAttribute("async", "");
+        a.setAttribute("defer", "");
+        a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+        document.head.appendChild(a);
+    </script>
+
+    <!-- Google Fonts - Tipografia Encorpada e Feminina -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS RESET & BASE */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #ff2d85;
+            --primary-light: #ffebf3;
+            --primary-dark: #c11e62;
+            --accent: #ff85c0;
+            --bg-page: #fffcfd;
+            --bg-accent: #fff0f6;
+            --text-main: #2d0a2d;
+            --text-light: #6a4c6a;
+            --white: #ffffff;
+            --shadow-soft: 0 10px 40px rgba(255, 45, 133, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: var(--text-main);
+            background-color: var(--bg-page);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, .serif {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+            font-weight: 900;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .text-center { text-align: center; }
+        .text-pink { color: var(--primary); }
+        .font-bold { font-weight: 700; }
+        .uppercase { text-transform: uppercase; }
+
+        /* BUTTONS */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 30px;
+            border-radius: 100px;
+            font-weight: 800;
+            font-size: 1.1rem;
+            text-align: center;
+            cursor: pointer;
+            border: none;
+            box-shadow: 0 12px 30px rgba(255, 45, 133, 0.25);
+            width: 100%;
+            max-width: 480px;
+            transition: var(--transition);
+            text-decoration: none;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(255, 45, 133, 0.4);
+        }
+
+        /* SECTIONS */
+        section { padding: 80px 0; }
+
+        .top-promo {
+            background-color: #ffeb3b; 
+            padding: 10px 15px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            color: #000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        /* HERO */
+        .hero {
+            padding: 60px 0 100px;
+            background: radial-gradient(circle at 100% 0%, #fff0f6 0%, transparent 40%),
+                        radial-gradient(circle at 0% 100%, #fff0f6 0%, transparent 40%);
+        }
+
+        .hero-title { font-size: clamp(2.5rem, 8vw, 4.5rem); margin-bottom: 20px; }
+        .hero-price-tag { font-size: clamp(2rem, 6vw, 3.5rem); color: var(--primary); margin: 25px 0; font-weight: 900; }
+
+        /* TIMELINE */
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .day-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 30px;
+            box-shadow: var(--shadow-soft);
+            text-align: center;
+            border-bottom: 10px solid var(--primary-light);
+            transition: var(--transition);
+        }
+
+        .day-label { color: var(--primary); font-size: 1.8rem; font-family: 'Playfair Display', serif; margin-bottom: 10px; display: block; font-weight: 900; }
+        .day-card h4 { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 800; margin-bottom: 10px; }
+        .day-card p { font-size: 0.95rem; color: var(--text-light); line-height: 1.5; }
+
+        /* OFFER */
+        .offer-section { background-color: var(--bg-accent); }
+        .pricing-wrap { display: flex; justify-content: center; align-items: stretch; flex-wrap: wrap; gap: 30px; margin-top: 40px; }
+        
+        .price-card {
+            background: white;
+            padding: 50px 35px;
+            border-radius: 40px;
+            box-shadow: var(--shadow-soft);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .price-card.featured { 
+            border: 3px solid var(--primary); 
+            transform: scale(1.05); 
+            z-index: 2; 
+        }
+
+        .price-card h3 { font-size: 1.5rem; color: var(--text-main); font-family: 'Montserrat', sans-serif; font-weight: 800; }
+        .price-new { font-size: 4.5rem; font-weight: 900; color: var(--primary); font-family: 'Playfair Display', serif; letter-spacing: -2px; margin: 10px 0; }
+        .price-new small { font-size: 1.4rem; vertical-align: middle; margin-right: 5px; }
+        
+        /* COUNTDOWN */
+        .countdown-timer {
+            margin-top: 15px;
+            font-size: 0.85rem;
+            color: var(--primary-dark);
+            font-weight: 800;
+            background: rgba(255, 45, 133, 0.1);
+            padding: 8px 20px;
+            border-radius: 50px;
+            display: inline-block;
+        }
+
+        /* BENEFITS SECTION */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .benefit-item {
+            background: white;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: var(--shadow-soft);
+            text-align: left;
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .benefit-icon {
+            background: var(--primary-light);
+            color: var(--primary);
+            width: 50px;
+            height: 50px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .benefit-content h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .benefit-content p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        /* WARRANTY SECTION */
+        .warranty-section {
+            background: linear-gradient(to bottom, #fffcfd, #fff0f6);
+        }
+
+        .warranty-card {
+            background: white;
+            border: 3px solid var(--primary-light);
+            padding: 60px 40px;
+            border-radius: 40px;
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            box-shadow: var(--shadow-soft);
+            text-align: left;
+        }
+
+        .warranty-seal {
+            font-size: 6rem;
+            flex-shrink: 0;
+        }
+
+        /* MODAL POPUP */
+        .modal-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(5px);
+            display: none; justify-content: center; align-items: center;
+            z-index: 2000;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 40px;
+            border-radius: 35px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .modal-content h2 { font-size: 2.2rem; color: var(--primary); }
+        .modal-content p { font-weight: 500; margin-bottom: 20px; }
+
+        /* NOTIFICATIONS */
+        .notification {
+            position: fixed;
+            bottom: 20px; left: 20px;
+            background: white;
+            padding: 12px 20px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            z-index: 1000;
+            transform: translateX(-150%);
+            transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            font-size: 0.8rem;
+            border-left: 6px solid var(--primary);
+            max-width: calc(100vw - 40px);
+        }
+
+        .notification.show { transform: translateX(0); }
+
+        /* RESPONSIVE FIXES */
+        @media (max-width: 992px) {
+            .price-card.featured { transform: scale(1); border-width: 2px; }
+            .pricing-wrap { gap: 20px; }
+            .warranty-card { flex-direction: column; text-align: center; padding: 40px 20px; }
+        }
+
+        @media (max-width: 768px) {
+            section { padding: 50px 0; }
+            .hero { padding: 40px 0 60px; }
+            .hero-title { line-height: 1.2; }
+            .day-card { padding: 30px 20px; }
+            .modal-content { padding: 30px 20px; }
+            .notification { left: 10px; bottom: 10px; padding: 10px 15px; }
+            .benefit-item { flex-direction: column; align-items: center; text-align: center; }
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+</head>
+<body>
+
+    <!-- TOP PROMO -->
+    <div class="top-promo text-center">
+        🔥 PROMOÇÃO ESPECIAL: Valor de R$ 9,90 expira hoje, <span id="current-date"></span>!
+    </div>
+
+    <!-- HERO -->
+    <section class="hero text-center">
+        <div class="container">
+            <h1 class="hero-title">Recupere o controle da sua rotina e do seu bolso.</h1>
+            <p style="font-size: 1.2rem; color: var(--text-light); max-width: 700px; margin: 0 auto; font-weight: 500;">Transforme o caos em prosperidade em apenas uma semana com um método simples e direto.</p>
+            <div class="hero-price-tag">Seu novo começo por apenas <span class="font-bold">R$ 9,90</span></div>
+            <a href="#oferta" class="btn btn-primary uppercase">QUERO MINHA TRANSFORMAÇÃO AGORA</a>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section>
+        <div class="container text-center">
+            <h2 style="font-size: clamp(2rem, 5vw, 3.2rem); margin-bottom: 10px;">O que acontece nos seus próximos 7 dias:</h2>
+            <p style="margin-bottom: 40px; color: var(--text-light); font-weight: 500;">Uma jornada guiada passo a passo para sua nova vida.</p>
+            <div class="timeline">
+                <div class="day-card">
+                    <span class="day-label">Dia 1</span>
+                    <h4>Limpeza Mental</h4>
+                    <p>Tirando o caos da cabeça e organizando suas prioridades reais.</p>
+                </div>
+                <div class="day-card">
+                    <span class="day-label">Dias 2-3</span>
+                    <h4>Rotina Leve</h4>
+                    <p>Criando um fluxo diário que trabalha para você, não contra você.</p>
+                </div>
+                <div class="day-card">
+                    <span class="day-label">Dias 4-5</span>
+                    <h4>Mapa Financeiro</h4>
+                    <p>Localizando gastos invisíveis e recuperando o fôlego do seu bolso.</p>
+                </div>
+                <div class="day-card">
+                    <span class="day-label">Dias 6-7</span>
+                    <h4>Vida Próspera</h4>
+                    <p>Estabelecendo rituais de manutenção para manter a paz para sempre.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section id="oferta" class="offer-section text-center">
+        <div class="container">
+            <h2 style="font-size: clamp(1.8rem, 5vw, 3rem);">O Seu Primeiro Passo para a Prosperidade</h2>
+            <p style="font-weight: 500; color: var(--text-light); margin-bottom: 40px;">Escolha a melhor opção para sua transformação hoje.</p>
+            
+            <div class="pricing-wrap">
+                <!-- Essencial 9,90 -->
+                <div class="price-card">
+                    <div>
+                        <h3>PROTOCOLO ESSENCIAL</h3>
+                        <p style="text-decoration: line-through; opacity: 0.5; margin-top: 10px; font-weight: 700;">R$ 47,00</p>
+                        <div class="price-new"><small>R$</small>9,90</div>
+                        <ul style="list-style: none; text-align: left; margin: 20px 0; font-size: 0.9rem; color: var(--text-light);">
+                            <li style="margin-bottom: 8px;">✓ Protocolo Digital 7 Dias</li>
+                            <li style="margin-bottom: 8px;">✓ Planilha de Gastos Simples</li>
+                            <li>✓ Acesso Vitalício</li>
+                        </ul>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openDiscountModal()" class="btn btn-primary" style="background: #a18ca1; box-shadow: none;">QUERO O ESSENCIAL</a>
+                </div>
+
+                <!-- Completo 24,90 -->
+                <div class="price-card featured">
+                    <div style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--primary); color: white; padding: 6px 20px; border-radius: 30px; font-size: 0.75rem; font-weight: 900;" class="uppercase">Mais Escolhido</div>
+                    <div>
+                        <h3>PROTOCOLO 7D + BÔNUS</h3>
+                        <p style="text-decoration: line-through; opacity: 0.5; margin-top: 10px; font-weight: 700;">R$ 197,00</p>
+                        <div class="price-new"><small>R$</small>24,90</div>
+                        <div class="countdown-timer" id="countdown-featured">Oferta expira em: 14:59</div>
+                        <ul style="list-style: none; text-align: left; margin: 20px 0; font-size: 0.9rem; font-weight: 600;">
+                            <li style="margin-bottom: 8px; color: var(--primary);">✓ Tudo do Essencial</li>
+                            <li style="margin-bottom: 8px;">✓ + 20 Bônus Exclusivos</li>
+                            <li style="margin-bottom: 8px;">✓ + Guia de Rituais Femininos</li>
+                            <li>✓ Kit Planner Digital Completo</li>
+                        </ul>
+                    </div>
+                    <a href="https://go.tribopay.com.br/jauv3ds3cw" class="btn btn-primary">QUERO O PACOTE COMPLETO</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUTROS BENEFÍCIOS -->
+    <section>
+        <div class="container text-center">
+            <h2 style="font-size: clamp(2rem, 5vw, 3rem);">Tudo que você vai receber hoje:</h2>
+            <p style="margin-bottom: 40px; color: var(--text-light); font-weight: 500;">Materiais práticos pensados para a rotina da mulher real.</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">📄</div>
+                    <div class="benefit-content">
+                        <h4>Protocolo Digital 7D</h4>
+                        <p>O guia passo a passo para limpar sua mente e organizar sua vida em uma semana.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">💰</div>
+                    <div class="benefit-content">
+                        <h4>Planilha de Prosperidade</h4>
+                        <p>Ferramenta simples para visualizar seu dinheiro e parar de perdê-lo sem perceber.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🧘</div>
+                    <div class="benefit-content">
+                        <h4>Guia de Rituais Femininos</h4>
+                        <p>Dicas de autocuidado que se encaixam até nos dias mais corridos.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">📅</div>
+                    <div class="benefit-content">
+                        <h4>Planner Semanal Prático</h4>
+                        <p>Modelos prontos para você imprimir ou usar no celular para não esquecer nada.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">✨</div>
+                    <div class="benefit-content">
+                        <h4>Lista de Hábitos Prósperos</h4>
+                        <p>Pequenas mudanças diárias que trazem grandes resultados a longo prazo.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🔑</div>
+                    <div class="benefit-content">
+                        <h4>Acesso Vitalício</h4>
+                        <p>O conteúdo é seu para sempre. Revise e aplique quantas vezes quiser.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GARANTIA -->
+    <section class="warranty-section">
+        <div class="container text-center">
+            <div class="warranty-card">
+                <div class="warranty-seal">🛡️</div>
+                <div>
+                    <h3 class="serif" style="font-size: clamp(1.5rem, 4vw, 2.2rem); margin-bottom: 15px;">Garantia Total de 7 Dias</h3>
+                    <p style="font-weight: 500; color: var(--text-light); line-height: 1.6;">
+                        Eu tenho tanta confiança no método que se em 7 dias você sentir que o protocolo não é para você, eu devolvo <b>100% do seu dinheiro</b>. Sem perguntas, sem burocracia. O seu risco é zero e a sua transformação é garantida.
+                    </p>
+                </div>
+            </div>
+            <div style="margin-top: 50px;">
+                <a href="#oferta" class="btn btn-primary uppercase">QUERO GARANTIR MEU ACESSO COM SEGURANÇA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPUP DESCONTO -->
+    <div class="modal-overlay" id="discount-modal">
+        <div class="modal-content">
+            <h2 class="serif">QUASE LÁ! 🌸</h2>
+            <p>Não saia sem essa vantagem! Que tal levar o <b>Pacote Completo</b> com um desconto ainda maior agora?</p>
+            <div style="background: var(--bg-accent); padding: 25px; border-radius: 20px; margin-bottom: 25px; border: 2px dashed var(--primary);">
+                <p style="text-decoration: line-through; opacity: 0.6; font-weight: 700; margin-bottom: 0;">De R$ 24,90</p>
+                <p style="font-size: 2.8rem; font-weight: 900; color: var(--primary); font-family: 'Playfair Display', serif;">Por R$ 19,90</p>
+            </div>
+            <a href="https://go.tribopay.com.br/iaf95" class="btn btn-primary" style="margin-bottom: 15px; width: 100%;">QUERO COM DESCONTO (R$ 19,90)</a>
+            <a href="https://go.tribopay.com.br/npr6yerlcl" style="color: var(--text-light); text-decoration: underline; font-size: 0.85rem; font-weight: 600;">Não, prefiro continuar com o Essencial de R$ 9,90</a>
+        </div>
+    </div>
+
+    <!-- NOTIFICAÇÕES -->
+    <div class="notification" id="notif">
+        <div style="background: var(--primary); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; flex-shrink: 0;">✓</div>
+        <div>
+            <p id="notif-text"><b>Maria</b> de São Paulo comprou agora.</p>
+            <p style="font-size: 0.7rem; opacity: 0.6; font-weight: 600;">Há poucos segundos</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer style="padding: 60px 0; background: #1a051a; color: white; text-align: center;">
+        <div class="container">
+            <p class="serif" style="font-size: 1.8rem; margin-bottom: 10px;">Protocolo Vida Próspera 7D</p>
+            <p style="opacity: 0.6; font-size: 0.85rem; font-weight: 500;">© 2026 • Todos os direitos reservados. Feito para inspirar mulheres.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Data Atual
+        const dateEl = document.getElementById('current-date');
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
+        }
+
+        // Modal de Desconto
+        function openDiscountModal() {
+            document.getElementById('discount-modal').style.display = 'flex';
+        }
+
+        // Fechar modal ao clicar fora (opcional)
+        window.onclick = function(event) {
+            const modal = document.getElementById('discount-modal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+
+        // Contagem Regressiva Evergreen (15 min)
+        function startCountdown(duration, display) {
+            var timer = duration, minutes, seconds;
+            setInterval(function () {
+                minutes = parseInt(timer / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+                display.textContent = "Oferta expira em: " + minutes + ":" + seconds;
+                if (--timer < 0) { timer = duration; }
+            }, 1000);
+        }
+        
+        // Iniciar carregamento
+        window.addEventListener('load', function () {
+            var fifteenMinutes = 60 * 15,
+                display = document.querySelector('#countdown-featured');
+            if (display) startCountdown(fifteenMinutes, display);
+            
+            // Iniciar notificações após delay inicial
+            setTimeout(() => {
+                showNotification();
+                setInterval(showNotification, Math.random() * (45000 - 25000) + 25000);
+            }, 8000);
+        });
+
+        // Notificações de Compra
+        const names = ["Beatriz", "Juliana", "Mariana", "Ana Clara", "Fernanda", "Isabela", "Camila", "Larissa", "Renata", "Patrícia", "Gabriela", "Tatiana", "Sueli", "Amanda"];
+        const cities = ["Salvador", "São Paulo", "Rio de Janeiro", "Curitiba", "Belo Horizonte", "Brasília", "Fortaleza", "Manaus", "Recife", "Porto Alegre", "Vitória", "Goiânia"];
+        const notif = document.getElementById('notif');
+        const notifText = document.getElementById('notif-text');
+
+        function showNotification() {
+            const name = names[Math.floor(Math.random() * names.length)];
+            const city = cities[Math.floor(Math.random() * cities.length)];
+            notifText.innerHTML = `<b>${name}</b> de ${city} acabou de garantir o Protocolo.`;
+            notif.classList.add('show');
+            
+            setTimeout(() => {
+                notif.classList.remove('show');
+            }, 6000);
+        }
+    </script>
+</body>
+</html>
